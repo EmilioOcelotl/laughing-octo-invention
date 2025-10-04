@@ -49,6 +49,8 @@ function hy2(){
   noise(1, 1).out()
 }
 
+
+
 // function hy3
 // function hy4.. > hy4-2
 
@@ -65,6 +67,9 @@ window.addEventListener("gamepadconnected", (e) => {
     if (gp.buttons[1].value == 1) {
       console.log("botón 1 presionado")
       hy2(); 
+    }
+    if(gp.buttons[2].value == 1){
+      hush(); 
     }
     requestAnimationFrame(update) // actualización animación 
   }
